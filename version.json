@@ -1,9 +1,13 @@
 {
-  "sha": "3fc1d93ca865ad313cf6b414043e7decd6390d22",
-  "short": "3fc1d93",
-  "date": "2026-11-30T11:24:55+05:00",
-  "msg": "installer: полная история для version.json (fetch-depth 0)",
+  "sha": "044b8706cb7731eff3b73b50f533ba9ca8e7aba6",
+  "short": "044b870",
+  "date": "2026-11-30T11:28:37+05:00",
+  "msg": "Фикс: /dealer/ в Docker-nginx уходил на панель вместо кабинета дилера",
   "commits": [
+    {
+      "sha": "044b8706cb7731eff3b73b50f533ba9ca8e7aba6",
+      "msg": "Фикс: /dealer/ в Docker-nginx уходил на панель вместо кабинета дилера"
+    },
     {
       "sha": "3fc1d93ca865ad313cf6b414043e7decd6390d22",
       "msg": "installer: полная история для version.json (fetch-depth 0)"
