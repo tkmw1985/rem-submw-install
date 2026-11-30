@@ -46,7 +46,15 @@ systemctl show-environment >/dev/null || { echo 'На сервере требу�
 script="$(realpath -- "${BASH_SOURCE[0]}")"
 cd -- "${1:-/opt/rem-submw}"
 project="$(pwd -P)"
-docker compose config --services | grep -Fxq submw || { echo "Сервис submw не найден в $project." >&2; exit 1; }
+if ! services="$(docker compose config --services)"; then
+  echo "Не удалось прочитать конфигурацию Docker Compose в $project." >&2
+  exit 1
+fi
+if ! grep -Fxq submw <<< "$services"; then
+  echo "Сервис submw не найден в $project. Доступные сервисы:" >&2
+  printf '%s\n' "$services" >&2
+  exit 1
+fi
 unit="$(systemd-escape --path --template=submw-update@.timer "$project")"
 
 if [[ ${2:-} != --setup-only ]]; then
