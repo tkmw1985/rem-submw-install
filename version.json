@@ -1,9 +1,13 @@
 {
-  "sha": "ef3b2f685f4fbf93ee31799d47852f0091e56596",
-  "short": "ef3b2f6",
-  "date": "2026-12-03T00:44:08+05:00",
-  "msg": "Remove deprecated application response rules tab",
+  "sha": "031d8630130766efce623ec00d0bd5f7e7bea64e",
+  "short": "031d863",
+  "date": "2026-12-03T00:58:00+05:00",
+  "msg": "Redesign dealer workspace and improve Happ QR handoff",
   "commits": [
+    {
+      "sha": "031d8630130766efce623ec00d0bd5f7e7bea64e",
+      "msg": "Redesign dealer workspace and improve Happ QR handoff"
+    },
     {
       "sha": "ef3b2f685f4fbf93ee31799d47852f0091e56596",
       "msg": "Remove deprecated application response rules tab"
@@ -119,10 +123,6 @@
     {
       "sha": "5cbb2ce1c3b49a533b8330794a330d1453f29cde",
       "msg": "Этап 7: Happ Premium (Install ID) + фронтинг + авто-вывод зашифрованных ссылок"
-    },
-    {
-      "sha": "a4893588b57d986c399670f0daff59cc315f0a1c",
-      "msg": "installer: caddy-сценарий — класть Caddyfile рядом с compose и подставлять домен"
     }
   ]
 }
