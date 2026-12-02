@@ -1,9 +1,13 @@
 {
-  "sha": "0c3cb8e1f4c98865931d91bc2e96e6425fa6eb3d",
-  "short": "0c3cb8e",
-  "date": "2026-12-03T01:46:36+05:00",
-  "msg": "Compact the admin subscription QR dialog",
+  "sha": "c49a1bd9b8f207b6081ea72937058b944a622355",
+  "short": "c49a1bd",
+  "date": "2026-12-03T02:03:00+05:00",
+  "msg": "Add admin toggle for fronting link tokenization",
   "commits": [
+    {
+      "sha": "c49a1bd9b8f207b6081ea72937058b944a622355",
+      "msg": "Add admin toggle for fronting link tokenization"
+    },
     {
       "sha": "0c3cb8e1f4c98865931d91bc2e96e6425fa6eb3d",
       "msg": "Compact the admin subscription QR dialog"
@@ -119,10 +123,6 @@
     {
       "sha": "044b8706cb7731eff3b73b50f533ba9ca8e7aba6",
       "msg": "Фикс: /dealer/ в Docker-nginx уходил на панель вместо кабинета дилера"
-    },
-    {
-      "sha": "3fc1d93ca865ad313cf6b414043e7decd6390d22",
-      "msg": "installer: полная история для version.json (fetch-depth 0)"
     }
   ]
 }
