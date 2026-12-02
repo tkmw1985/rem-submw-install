@@ -1,9 +1,17 @@
 {
-  "sha": "031d8630130766efce623ec00d0bd5f7e7bea64e",
-  "short": "031d863",
-  "date": "2026-12-03T00:58:00+05:00",
-  "msg": "Redesign dealer workspace and improve Happ QR handoff",
+  "sha": "53c26a814ffd11bbaf6bda9e547336d700a44567",
+  "short": "53c26a8",
+  "date": "2026-12-03T01:29:03+05:00",
+  "msg": "Tokenize Happ fronting subscription links",
   "commits": [
+    {
+      "sha": "53c26a814ffd11bbaf6bda9e547336d700a44567",
+      "msg": "Tokenize Happ fronting subscription links"
+    },
+    {
+      "sha": "701749fff4e534dfffe09ec1c3bd264fb22ae5ba",
+      "msg": "Fix dealer creation and use Happ fronting in admin shortcuts"
+    },
     {
       "sha": "031d8630130766efce623ec00d0bd5f7e7bea64e",
       "msg": "Redesign dealer workspace and improve Happ QR handoff"
@@ -115,14 +123,6 @@
     {
       "sha": "4a1cf9b594e090fe253c6721288ba8f61d025dc4",
       "msg": "Этап 9: обновление — кнопка авто-обновления + исправление проверки версии (404)"
-    },
-    {
-      "sha": "5a822bb07713f6d8392a5a963bc4d024606eef7d",
-      "msg": "Этап 8: партнёрские ссылки (библиотека + массовое назначение) + HWID-шаблоны"
-    },
-    {
-      "sha": "5cbb2ce1c3b49a533b8330794a330d1453f29cde",
-      "msg": "Этап 7: Happ Premium (Install ID) + фронтинг + авто-вывод зашифрованных ссылок"
     }
   ]
 }
