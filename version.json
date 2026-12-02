@@ -1,9 +1,13 @@
 {
-  "sha": "27a8baa0b8c0313e13933d0801b81ceb0f0d8fa5",
-  "short": "27a8baa",
-  "date": "2026-12-03T00:23:51+05:00",
-  "msg": "Simplify admin navigation and start Go with SubMW",
+  "sha": "ea509d5f4940864d8fae3449df94e0bc374a2c5b",
+  "short": "ea509d5",
+  "date": "2026-12-03T00:28:08+05:00",
+  "msg": "Verify hidden admin tabs and retain service checks",
   "commits": [
+    {
+      "sha": "ea509d5f4940864d8fae3449df94e0bc374a2c5b",
+      "msg": "Verify hidden admin tabs and retain service checks"
+    },
     {
       "sha": "27a8baa0b8c0313e13933d0801b81ceb0f0d8fa5",
       "msg": "Simplify admin navigation and start Go with SubMW"
@@ -119,10 +123,6 @@
     {
       "sha": "987c39e96feb4ca5a297c80bd214eaa047b6ff58",
       "msg": "Убрать upstream README"
-    },
-    {
-      "sha": "bac62663a32818176ce62a69b84880e5f3d5d1f2",
-      "msg": "Этап 6: зашифрованный установщик (как у бота) для приватного форка"
     }
   ]
 }
