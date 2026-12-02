@@ -1,9 +1,13 @@
 {
-  "sha": "ea509d5f4940864d8fae3449df94e0bc374a2c5b",
-  "short": "ea509d5",
-  "date": "2026-12-03T00:28:08+05:00",
-  "msg": "Verify hidden admin tabs and retain service checks",
+  "sha": "ef3b2f685f4fbf93ee31799d47852f0091e56596",
+  "short": "ef3b2f6",
+  "date": "2026-12-03T00:44:08+05:00",
+  "msg": "Remove deprecated application response rules tab",
   "commits": [
+    {
+      "sha": "ef3b2f685f4fbf93ee31799d47852f0091e56596",
+      "msg": "Remove deprecated application response rules tab"
+    },
     {
       "sha": "ea509d5f4940864d8fae3449df94e0bc374a2c5b",
       "msg": "Verify hidden admin tabs and retain service checks"
@@ -119,10 +123,6 @@
     {
       "sha": "a4893588b57d986c399670f0daff59cc315f0a1c",
       "msg": "installer: caddy-сценарий — класть Caddyfile рядом с compose и подставлять домен"
-    },
-    {
-      "sha": "987c39e96feb4ca5a297c80bd214eaa047b6ff58",
-      "msg": "Убрать upstream README"
     }
   ]
 }
