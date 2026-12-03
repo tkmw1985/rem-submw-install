@@ -1,9 +1,13 @@
 {
-  "sha": "874ee0a8194e56deba05433b2e94b3f82b541c4a",
-  "short": "874ee0a",
-  "date": "2026-12-04T00:44:11+05:00",
-  "msg": "Unify subscription issuance in admin and dealer client cards (#1)",
+  "sha": "57906775ed3f683fd7dd62fde2d316e45caaa300",
+  "short": "5790677",
+  "date": "2026-12-04T01:11:59+05:00",
+  "msg": "Add Relay and Studio themes to the dealer cabinet (#2)",
   "commits": [
+    {
+      "sha": "57906775ed3f683fd7dd62fde2d316e45caaa300",
+      "msg": "Add Relay and Studio themes to the dealer cabinet (#2)"
+    },
     {
       "sha": "874ee0a8194e56deba05433b2e94b3f82b541c4a",
       "msg": "Unify subscription issuance in admin and dealer client cards (#1)"
@@ -119,10 +123,6 @@
     {
       "sha": "f3ad5be7e3228326638a1a75e8d9d364f10676cd",
       "msg": "Включить обновление Docker из админки через службу на сервере"
-    },
-    {
-      "sha": "ace2dab238cf6a4587fd674f883af8f7eb60fd07",
-      "msg": "Обновить дизайн кабинета дилера"
     }
   ]
 }
