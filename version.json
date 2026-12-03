@@ -1,9 +1,13 @@
 {
-  "sha": "c49a1bd9b8f207b6081ea72937058b944a622355",
-  "short": "c49a1bd",
-  "date": "2026-12-03T02:03:00+05:00",
-  "msg": "Add admin toggle for fronting link tokenization",
+  "sha": "874ee0a8194e56deba05433b2e94b3f82b541c4a",
+  "short": "874ee0a",
+  "date": "2026-12-04T00:44:11+05:00",
+  "msg": "Unify subscription issuance in admin and dealer client cards (#1)",
   "commits": [
+    {
+      "sha": "874ee0a8194e56deba05433b2e94b3f82b541c4a",
+      "msg": "Unify subscription issuance in admin and dealer client cards (#1)"
+    },
     {
       "sha": "c49a1bd9b8f207b6081ea72937058b944a622355",
       "msg": "Add admin toggle for fronting link tokenization"
@@ -119,10 +123,6 @@
     {
       "sha": "ace2dab238cf6a4587fd674f883af8f7eb60fd07",
       "msg": "Обновить дизайн кабинета дилера"
-    },
-    {
-      "sha": "044b8706cb7731eff3b73b50f533ba9ca8e7aba6",
-      "msg": "Фикс: /dealer/ в Docker-nginx уходил на панель вместо кабинета дилера"
     }
   ]
 }
